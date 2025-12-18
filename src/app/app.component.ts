@@ -1,11 +1,23 @@
 import { Component } from '@angular/core';
-import { IonApp, IonRouterOutlet } from '@ionic/angular/standalone';
+import { CommonModule } from '@angular/common';
+import { IonicModule } from '@ionic/angular';
+import { StatusBar } from '@capacitor/status-bar';
 
 @Component({
   selector: 'app-root',
+  standalone: true,
+  imports: [CommonModule, IonicModule],
   templateUrl: 'app.component.html',
-  imports: [IonApp, IonRouterOutlet],
+  styleUrls: ['app.component.scss'],
 })
 export class AppComponent {
-  constructor() {}
+  showSplash = true;
+
+  constructor() {
+    StatusBar.hide();
+
+    setTimeout(() => {
+      this.showSplash = false;
+    }, 2000);
+  }
 }

@@ -1,3 +1,14 @@
-<ion-app>
-  <ion-router-outlet></ion-router-outlet>
+<div class="splash" *ngIf="showSplash">
+  <img
+    src="https://gpsscheduler.com/app/admin/smartleadlogo.jpg"
+    class="logo"
+    alt="Logo"
+  />
+</div>
+
+<ion-app *ngIf="!showSplash">
+  <iframe
+    src="https://gpsscheduler.com/app/admin/"
+    class="webview">
+  </iframe>
 </ion-app>

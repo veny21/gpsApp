@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">gpsApp</string>
+    <string name="title_activity_main">gpsApp</string>
+    <string name="package_name">com.yourcompany.gpsapp</string>
+    <string name="custom_url_scheme">com.yourcompany.gpsapp</string>
+</resources>
